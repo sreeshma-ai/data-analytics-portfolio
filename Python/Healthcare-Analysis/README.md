@@ -1,56 +1,63 @@
-# Healthcare Data Analysis
+# Healthcare Data Analysis Using Python
 
-## 1. Project Overview
-This project focuses on analysing healthcare data using Python to understand patient information, identify patterns and generate meaningful insights.
+## Project Overview
+This project focuses on analysing healthcare data using Python to identify patterns, trends and insights related to patients, medical costs, treatments and hospital outcomes.
 
-## 2. Project Objectives
-- Understand the healthcare dataset.
+## Objectives
+- Understand and explore healthcare data.
 - Identify and handle missing values.
 - Perform data cleaning and preprocessing.
 - Conduct Exploratory Data Analysis (EDA).
-- Detect and analyse outliers.
-- Explore relationships between variables.
-- Identify key healthcare trends and insights.
+- Detect outliers and analyse distributions.
+- Identify relationships between healthcare variables.
+- Generate meaningful insights through data visualization.
 
-## 3. Dataset Description
-The dataset contains healthcare-related information, including:
-- Patient Age
-- Gender
-- Diagnosis
-- Treatment
-- Admission Date
-- Discharge Date
+## Dataset Description
+The dataset contains 2,000 healthcare records with information such as:
+- Patient ID
+- Age and Gender
+- Diagnosis and Treatment
+- Admission and Discharge Dates
 - Length of Stay
-- Outcome
+- Medical Cost
+- Insurance and Insurance Provider
 - Department
+- Patient Outcome
 
-## 4. Tools and Technologies
+## Tools and Technologies
 - Python
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
+- Scikit-learn
 - Google Colab
-- Jupyter Notebook
 
-## 5. Project Workflow
+## Project Workflow
 1. Data Loading
 2. Data Understanding
-3. Missing Value Analysis
-4. Data Cleaning
-5. Exploratory Data Analysis
-6. Outlier Detection
-7. Correlation Analysis
+3. Data Cleaning
+4. Missing Value Treatment
+5. Exploratory Data Analysis (EDA)
+6. Statistical Analysis
+7. Outlier Detection
 8. Data Visualization
-9. Insights and Conclusions
+9. Insight Generation
 
-## 6. Key Findings
-Key findings and observations will be documented after completing the analysis.
+## Project Structure
+```text
+Healthcare-Analysis/
+│
+├── data/
+│   └── Healthcare_Sample_2000.xlsx
+│
+├── notebooks/
+│   ├── Healthcare_Analysis.ipynb
+│   └── README.md
+│
+├── README.md
+└── requirements.txt
+```
 
-## 7. Project Structure
-- `notebooks/` – Jupyter Notebook containing the analysis.
-- `data/` – Dataset used for the project.
-- `images/` – Visualizations and analysis outputs.
-
-## 8. Project Status
-Data cleaning and exploratory data analysis.
+## Project Status
+Data cleaning and exploratory data analysis are part of this project. Further analysis and insights will be documented as the project progresses.
